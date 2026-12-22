@@ -1,6 +1,6 @@
 # CrossTube
 🎨📺 Crosstube — Material 3 Expressive &amp; AMOLED YouTube/Shorts client prototype with a spring-morphing dock, TV-code auth UI, SponsorBlock markers, and 50+ settings.
-<img width="764" height="1598" alt="d22fd562-dbc3-41d9-a71a-2da47197fb1b" src="https://github.com/user-attachments/assets/0eff6ee7-e60d-4d43-b54b-62e0466994df" /><img width="768" height="1601" alt="dc3a52c4-afef-46cb-9a34-fc4a87254feb" src="https://github.com/user-attachments/assets/32f2ea40-3591-4423-879d-623dcb3fb048" /><img width="760" height="1598" alt="8863aec5-b14c-44f0-95cb-e737daeec054" src="https://github.com/user-attachments/assets/61809e22-8874-4ca0-b7a6-9630a28e5512" />
+<img width="440" height="960" alt="d22fd562-dbc3-41d9-a71a-2da47197fb1b" src="https://github.com/user-attachments/assets/0eff6ee7-e60d-4d43-b54b-62e0466994df" /><img width="440" height="960" alt="dc3a52c4-afef-46cb-9a34-fc4a87254feb" src="https://github.com/user-attachments/assets/32f2ea40-3591-4423-879d-623dcb3fb048" /><img width="440" height="960" alt="8863aec5-b14c-44f0-95cb-e737daeec054" src="https://github.com/user-attachments/assets/61809e22-8874-4ca0-b7a6-9630a28e5512" />
 
 
 
